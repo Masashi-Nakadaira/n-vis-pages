@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "TEAMID1234.com.navis.app"
+        ],
+        "components": [
+          {
+            "/": "/mini-apps/*",
+            "comment": "Open a reviewed navis mini-app detail page"
+          },
+          {
+            "/": "/catalog/*",
+            "comment": "Open a curated navis feature-library collection"
+          }
+        ]
+      }
+    ]
+  }
+}
